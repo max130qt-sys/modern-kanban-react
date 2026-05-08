@@ -1,0 +1,393 @@
+/* =========================================
+   src/styles/app.css
+========================================= */
+
+/* =========================================
+   RESET
+========================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family:
+    Inter,
+    Arial,
+    Helvetica,
+    sans-serif;
+
+  background:
+    radial-gradient(
+      circle at top,
+      #172554 0%,
+      #0f172a 45%,
+      #020617 100%
+    );
+
+  color: white;
+
+  min-height: 100vh;
+
+  overflow-x: hidden;
+}
+
+/* =========================================
+   ROOT
+========================================= */
+
+#root {
+  min-height: 100vh;
+}
+
+/* =========================================
+   GLOBAL
+========================================= */
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  transition: 0.3s ease;
+  border: none;
+}
+
+input,
+textarea,
+select {
+  outline: none;
+  transition: 0.3s ease;
+}
+
+ul {
+  list-style: none;
+}
+
+/* =========================================
+   SCROLLBAR
+========================================= */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+/* =========================================
+   TEXT
+========================================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 700;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.primary-btn {
+  border: none;
+
+  padding: 14px 24px;
+
+  border-radius: 16px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #2563eb,
+      #7c3aed
+    );
+
+  color: white;
+
+  font-weight: 700;
+
+  box-shadow:
+    0px 8px 24px rgba(37,99,235,0.35);
+}
+
+.primary-btn:hover {
+  transform: translateY(-3px);
+}
+
+.secondary-btn {
+  border: none;
+
+  padding: 14px 24px;
+
+  border-radius: 16px;
+
+  background: #1e293b;
+
+  color: white;
+
+  font-weight: 700;
+}
+
+.secondary-btn:hover {
+  background: #334155;
+}
+
+/* =========================================
+   GLASS CARD
+========================================= */
+
+.glass-card {
+  background:
+    rgba(17,24,39,0.82);
+
+  border: 1px solid #1e293b;
+
+  border-radius: 26px;
+
+  backdrop-filter: blur(18px);
+
+  box-shadow:
+    0px 14px 35px rgba(0,0,0,0.35);
+}
+
+/* =========================================
+   FORM INPUTS
+========================================= */
+
+.custom-input {
+  background: #0f172a;
+
+  border: 1px solid #334155;
+
+  border-radius: 16px;
+
+  color: white;
+
+  padding: 15px 18px;
+
+  width: 100%;
+}
+
+.custom-input:focus {
+  border-color: #2563eb;
+
+  box-shadow:
+    0px 0px 0px 4px rgba(37,99,235,0.18);
+}
+
+.custom-input::placeholder {
+  color: #64748b;
+}
+
+/* =========================================
+   NAVBAR MODERNO
+========================================= */
+
+.modern-navbar {
+  height: 90px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 30px;
+
+  background:
+    rgba(15,23,42,0.9);
+
+  border-bottom: 1px solid #1e293b;
+
+  backdrop-filter: blur(12px);
+
+  z-index: 10;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.navbar-logo {
+  width: 55px;
+  height: 55px;
+
+  border-radius: 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background:
+    linear-gradient(
+      135deg,
+      #2563eb,
+      #7c3aed
+    );
+
+  font-size: 24px;
+
+  box-shadow:
+    0px 10px 24px rgba(37,99,235,0.35);
+}
+
+.navbar-title {
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.navbar-subtitle {
+  color: #94a3b8;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.navbar-user-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  background:
+    rgba(30,41,59,0.8);
+
+  border: 1px solid #334155;
+
+  padding: 10px 16px;
+
+  border-radius: 18px;
+}
+
+.navbar-avatar {
+  width: 46px;
+  height: 46px;
+
+  border-radius: 50%;
+
+  background:
+    linear-gradient(
+      135deg,
+      #2563eb,
+      #7c3aed
+    );
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.navbar-username {
+  font-size: 15px;
+  margin-bottom: 2px;
+}
+
+.navbar-role {
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+.navbar-logout-btn {
+  padding: 13px 22px;
+
+  border-radius: 16px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #dc2626,
+      #ef4444
+    );
+
+  color: white;
+
+  font-weight: 700;
+
+  box-shadow:
+    0px 8px 20px rgba(220,38,38,0.3);
+}
+
+.navbar-logout-btn:hover {
+  transform: translateY(-3px);
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 992px) {
+
+  .modern-navbar {
+    padding: 0 20px;
+  }
+
+  .navbar-title {
+    font-size: 22px;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .modern-navbar {
+    height: auto;
+
+    padding: 18px;
+
+    flex-direction: column;
+    align-items: flex-start;
+
+    gap: 16px;
+  }
+
+  .navbar-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+}
+
+@media (max-width: 576px) {
+
+  .navbar-user-card {
+    display: none;
+  }
+
+  .navbar-title {
+    font-size: 20px;
+  }
+
+}

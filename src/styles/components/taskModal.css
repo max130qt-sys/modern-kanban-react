@@ -1,0 +1,108 @@
+.modal-overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,0.65);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:999;
+    backdrop-filter:blur(6px);
+}
+
+.task-modal{
+    width:500px;
+    background:#111827;
+    border-radius:28px;
+    padding:30px;
+    border:1px solid rgba(255,255,255,0.08);
+    box-shadow:0 0 35px rgba(0,0,0,0.5);
+    animation:fadeIn 0.3s ease;
+}
+
+.modal-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.modal-header h2{
+    color:white;
+}
+
+.modal-header button{
+    width:40px;
+    height:40px;
+    border:none;
+    border-radius:12px;
+    background:#1f2937;
+    color:white;
+    cursor:pointer;
+}
+
+.form-group{
+    display:flex;
+    flex-direction:column;
+    margin-bottom:20px;
+}
+
+.form-group label{
+    color:#cbd5e1;
+    margin-bottom:10px;
+    font-size:14px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select{
+    background:#1e293b;
+    border:1px solid rgba(255,255,255,0.08);
+    border-radius:14px;
+    padding:14px;
+    color:white;
+    outline:none;
+    resize:none;
+}
+
+.form-group textarea{
+    min-height:120px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus{
+    border-color:#5b5cff;
+    box-shadow:0 0 15px rgba(91,92,255,0.25);
+}
+
+.modal-buttons{
+    display:flex;
+    justify-content:flex-end;
+    gap:15px;
+    margin-top:25px;
+}
+
+.cancel-btn,
+.save-btn{
+    border:none;
+    padding:14px 20px;
+    border-radius:14px;
+    cursor:pointer;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.cancel-btn{
+    background:#1f2937;
+    color:white;
+}
+
+.save-btn{
+    background:linear-gradient(135deg,#5b5cff,#7c4dff);
+    color:white;
+}
+
+.save-btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 0 20px rgba(91,92,255,0.4);
+}

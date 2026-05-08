@@ -1,0 +1,85 @@
+.task-card{
+    background:rgba(18,18,30,0.92);
+    border:1px solid rgba(255,255,255,0.05);
+    border-radius:22px;
+    padding:22px;
+    margin-bottom:18px;
+    transition:0.3s;
+    box-shadow:0 0 20px rgba(0,0,0,0.25);
+}
+
+.task-card:hover{
+    transform:translateY(-4px);
+    border-color:#5b5cff;
+    box-shadow:0 0 25px rgba(91,92,255,0.25);
+}
+
+.task-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:15px;
+}
+
+.task-date{
+    color:#94a3b8;
+    font-size:12px;
+}
+
+.task-actions{
+    display:flex;
+    gap:10px;
+}
+
+.edit-btn,
+.delete-btn{
+    border:none;
+    padding:8px 12px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:12px;
+    transition:0.3s;
+}
+
+.edit-btn{
+    background:#312e81;
+    color:white;
+}
+
+.edit-btn:hover{
+    background:#4338ca;
+}
+
+.delete-btn{
+    background:#7f1d1d;
+    color:white;
+}
+
+.delete-btn:hover{
+    background:#b91c1c;
+}
+
+.task-status{
+    margin-bottom:15px;
+}
+
+.task-status span{
+    padding:8px 14px;
+    border-radius:30px;
+    background:rgba(91,92,255,0.18);
+    color:#8b8cff;
+    font-size:12px;
+    font-weight:600;
+}
+
+.task-card h3{
+    color:white;
+    margin-bottom:12px;
+    font-size:20px;
+}
+
+.task-card p{
+    color:#94a3b8;
+    line-height:1.6;
+    font-size:14px;
+}

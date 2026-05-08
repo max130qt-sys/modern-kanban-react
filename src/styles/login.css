@@ -1,0 +1,298 @@
+/* src/styles/login.css */
+
+.login-container {
+  min-height: 100vh;
+  background:
+    linear-gradient(
+      135deg,
+      #020617 0%,
+      #0f172a 45%,
+      #111827 100%
+    );
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 40px;
+
+  position: relative;
+  overflow: hidden;
+}
+
+/* ======================================== */
+/* 🔥 FONDOS DECORATIVOS */
+/* ======================================== */
+
+.login-background-circle {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+}
+
+.circle-1 {
+  width: 350px;
+  height: 350px;
+
+  background: rgba(37, 99, 235, 0.35);
+
+  top: -120px;
+  left: -120px;
+}
+
+.circle-2 {
+  width: 300px;
+  height: 300px;
+
+  background: rgba(168, 85, 247, 0.25);
+
+  bottom: -100px;
+  right: -100px;
+}
+
+/* ======================================== */
+/* 🔥 CARD */
+/* ======================================== */
+
+.login-card {
+  width: 100%;
+  max-width: 500px;
+
+  background: rgba(17, 24, 39, 0.92);
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  backdrop-filter: blur(12px);
+
+  border-radius: 28px;
+
+  padding: 45px;
+
+  box-shadow:
+    0 10px 40px rgba(0,0,0,0.45);
+
+  position: relative;
+  z-index: 2;
+}
+
+/* ======================================== */
+/* 🔥 HEADER */
+/* ======================================== */
+
+.login-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.login-logo {
+  width: 90px;
+  height: 90px;
+
+  margin: auto;
+  margin-bottom: 20px;
+
+  border-radius: 22px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #2563eb,
+      #7c3aed
+    );
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 42px;
+
+  box-shadow:
+    0 0 25px rgba(37, 99, 235, 0.5);
+}
+
+.login-header h1 {
+  color: white;
+  font-size: 38px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.login-header p {
+  color: #94a3b8;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* ======================================== */
+/* 🔥 FORM */
+/* ======================================== */
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.input-group-custom {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group-custom label {
+  color: #cbd5e1;
+  margin-bottom: 10px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.input-group-custom input {
+  width: 100%;
+
+  padding: 16px 18px;
+
+  border-radius: 14px;
+
+  border: 1px solid #334155;
+
+  background: #0f172a;
+
+  color: white;
+
+  font-size: 16px;
+
+  transition: 0.3s;
+}
+
+.input-group-custom input:focus {
+  outline: none;
+
+  border-color: #2563eb;
+
+  box-shadow:
+    0 0 0 4px rgba(37, 99, 235, 0.2);
+}
+
+.input-group-custom input::placeholder {
+  color: #64748b;
+}
+
+/* ======================================== */
+/* 🔥 BUTTON */
+/* ======================================== */
+
+.login-btn {
+  width: 100%;
+
+  padding: 17px;
+
+  border: none;
+
+  border-radius: 14px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #2563eb,
+      #7c3aed
+    );
+
+  color: white;
+
+  font-size: 17px;
+  font-weight: 700;
+
+  transition: 0.3s;
+
+  margin-top: 10px;
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 10px 25px rgba(37, 99, 235, 0.4);
+}
+
+.login-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* ======================================== */
+/* 🔥 USERS */
+/* ======================================== */
+
+.demo-users {
+  margin-top: 35px;
+
+  background: rgba(15, 23, 42, 0.8);
+
+  border: 1px solid rgba(255,255,255,0.06);
+
+  border-radius: 18px;
+
+  padding: 22px;
+}
+
+.demo-users h5 {
+  color: white;
+  margin-bottom: 18px;
+  font-size: 18px;
+}
+
+.demo-user {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 14px 16px;
+
+  border-radius: 12px;
+
+  margin-bottom: 12px;
+}
+
+.demo-user span {
+  color: #cbd5e1;
+}
+
+.demo-user strong {
+  color: white;
+}
+
+.admin-user {
+  background: rgba(37, 99, 235, 0.15);
+  border: 1px solid rgba(37, 99, 235, 0.3);
+}
+
+.normal-user {
+  background: rgba(16, 185, 129, 0.12);
+  border: 1px solid rgba(16, 185, 129, 0.25);
+}
+
+/* ======================================== */
+/* 🔥 RESPONSIVE */
+/* ======================================== */
+
+@media(max-width: 600px) {
+
+  .login-card {
+    padding: 30px 24px;
+  }
+
+  .login-header h1 {
+    font-size: 30px;
+  }
+
+  .login-logo {
+    width: 75px;
+    height: 75px;
+    font-size: 34px;
+  }
+
+  .demo-user {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+}
